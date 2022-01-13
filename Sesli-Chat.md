@@ -1,0 +1,1 @@
+http://www.seslichatturkey.com [Sesli Sohbet](http://www.seslichatturkey.com) Platformu olarak sizlere [Sesli Siteler](http://www.seslichatturkey.com) arasında en kaliteli ve seviyeli ortamları sunmaktadır.
